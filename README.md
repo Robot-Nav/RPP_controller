@@ -7,7 +7,7 @@
 ![Platform](https://img.shields.io/badge/Platform-Linux-lightgrey.svg)
 ![Build](https://img.shields.io/badge/Build-passing-success.svg)
 
-独立纯 C++ 实现的 Regulated Pure Pursuit（受控纯追踪）路径跟踪控制器。本项目从 ROS nav2 的 `regulated_pure_pursuit_controller` 完全解耦重构而来，移除了全部 ROS 依赖，提供标准化 C++ 接口，可直接嵌入任何移动机器人控制系统。
+独立纯 C++ 实现的 Regulated Pure Pursuit（调节纯追踪）路径跟踪控制器。本项目从 ROS nav2 的 `regulated_pure_pursuit_controller` 完全解耦重构而来，移除了全部 ROS 依赖，提供标准化 C++ 接口，可直接嵌入任何移动机器人控制系统。
 
 ---
 
